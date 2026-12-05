@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-04T04:44:43.122Z",
-  "indiaDate": "2026-12-04",
+  "updatedAt": "2026-12-05T12:32:39.354Z",
+  "indiaDate": "2026-12-05",
   "retention": "two calendar months",
-  "cutoff": "2026-10-04",
+  "cutoff": "2026-10-05",
   "coverage": "Curated, not exhaustive; conservative English-production filter. StreamRadar first-observed dates are NOT OTT dates. GQ dates are explicit arrivals or labelled recommendation dates.",
   "movieCount": 47,
   "seriesCount": 36,
   "sourceHealth": {
     "streamradar": {
       "state": "ok",
-      "checkedAt": "2026-12-04T04:44:35.137Z",
+      "checkedAt": "2026-12-05T12:32:14.699Z",
       "rawCount": 200
     },
     "gq": {
