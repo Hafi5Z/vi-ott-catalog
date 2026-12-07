@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-06T12:31:41.084Z",
-  "indiaDate": "2026-12-06",
+  "updatedAt": "2026-12-07T14:07:17.265Z",
+  "indiaDate": "2026-12-07",
   "retention": "two calendar months",
-  "cutoff": "2026-10-06",
+  "cutoff": "2026-10-07",
   "coverage": "Curated, not exhaustive; conservative English-production filter. StreamRadar first-observed dates are NOT OTT dates. GQ dates are explicit arrivals or labelled recommendation dates.",
-  "movieCount": 47,
-  "seriesCount": 36,
+  "movieCount": 66,
+  "seriesCount": 44,
   "sourceHealth": {
     "streamradar": {
       "state": "ok",
-      "checkedAt": "2026-12-06T12:31:28.225Z",
+      "checkedAt": "2026-12-07T14:06:42.693Z",
       "rawCount": 200
     },
     "gq": {
@@ -31,7 +31,47 @@
   "unresolved": [
     {
       "source": "StreamRadar",
-      "title": "Avengers Endgame: Encore",
+      "title": "Scene",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Sarvagunn Sampann",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "27 Steps of May",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "An Open Field",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Victims of the Day",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Dasher",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "April X",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Maddie’s Secret",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "The Buffalo Miracle",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
@@ -41,92 +81,52 @@
     },
     {
       "source": "StreamRadar",
-      "title": "Dot to Dot: Will I Be Single Forever?",
+      "title": "The Hotline",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
       "source": "StreamRadar",
-      "title": "Tyler Perry’s The Gospel of Christmas",
+      "title": "NFL Netflix Gameday: Thanksgiving Eve, Packers vs. Rams",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
       "source": "StreamRadar",
-      "title": "The Vvaan",
+      "title": "One Last Order",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
       "source": "StreamRadar",
-      "title": "WWE Crown Jewel 2026",
+      "title": "Motor City",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
       "source": "StreamRadar",
-      "title": "Heartbeat",
+      "title": "Gift",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
       "source": "StreamRadar",
-      "title": "Avaraachan & Sons",
+      "title": "Sacred Jewel",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
       "source": "StreamRadar",
-      "title": "Kagitham Padavalu",
+      "title": "Chaalchitra: The Sacred Frame",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
       "source": "StreamRadar",
-      "title": "Kordell Stewart / Slash & Burn",
+      "title": "Pitch To Get Rich Season 2",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
       "source": "StreamRadar",
-      "title": "Oru Anveshanathinte Thudakkam",
+      "title": "Chaalchitra: The Sacred Frame",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
       "source": "StreamRadar",
-      "title": "The Flores Massacre",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Jeet Ki Zid",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Southern Charm Season 12",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Kauriburi The Curshed Temple",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Vigil Season 3",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Student of the Year: After Dark",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "The Lord of the Rings: The Rings of Power Season 3",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Stick Season 2",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Stars and Vows: Anele & Buzza",
+      "title": "Panchayat Season 5",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
@@ -136,12 +136,107 @@
     },
     {
       "source": "StreamRadar",
+      "title": "The December Breeze",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
       "title": "Raandhuni Na Kaanduni",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
       "source": "StreamRadar",
+      "title": "Literally! With Rob Lowe",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Pride and Prejudice",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Premik Premika aar Petnee",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "The Summer We Met",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Manglik",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Vigil Season 3",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Kauriburi The Curshed Temple",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Stick Season 2",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Percy Jackson and the Olympians S3",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Campus Diaries Season 2",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "The Hunting Wives Season 2",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Yellow jackets Season 4",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "The Lord of the Rings: The Rings of Power Season 3",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Dhindora Season 2",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Southern Charm Season 12",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Manglik",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Student of the Year: After Dark",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
       "title": "All’s Fair Season 2",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Valentina and the 12 Signs",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
@@ -156,22 +251,17 @@
     },
     {
       "source": "StreamRadar",
-      "title": "Premik Premika aar Petnee",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
       "title": "The Gilded Age Season 4",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
       "source": "StreamRadar",
-      "title": "The Devils Plan Season 3",
+      "title": "Alan’s Universe",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
       "source": "StreamRadar",
-      "title": "Crime Patrol 2026",
+      "title": "The Devils Plan Season 3",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
@@ -185,114 +275,14 @@
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
-      "source": "StreamRadar",
-      "title": "Black Doves Season 2",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "North of North Season 2",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Masha And The Bear Season 7",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "The Traitor Within",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Ayyana Mane Season 2",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Birangana Season 2",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Where’s Wanda? Season 2",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Sattamum Needhiyum Season 2",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Happy’s Place Season 3",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Shwetkali Season 2",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "The Sisters Grimm Season 2",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "R91",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "The Legend of Hanuman Season 7",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Mecha Builders",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "The Terminal List Season 2",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Kiff Season 3",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Lupin Part 4",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Tulsa King Season 4",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Couldn’t Agree Less with Allison & Isaac",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "9-1-1 Season 10",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Roadies Season 21",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
       "source": "GQ India",
       "title": "Matchbox The Movie",
       "reason": "Ambiguous identity: 0 cast-confirmed matches"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Nine to Six",
+      "reason": "IMDb metadata missing"
     }
   ]
 }
