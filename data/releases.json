@@ -1,44 +1,5 @@
 [
   {
-    "id": "tt31049299",
-    "type": "movie",
-    "name": "Animals",
-    "poster": "https://images.metahub.space/poster/small/tt31049299/img",
-    "releaseInfo": "2026",
-    "sourceTitle": "Animals",
-    "date": "2026-10-09",
-    "dateKind": "reported-ott-date",
-    "source": "GQ India",
-    "sourceUrl": "https://www.gqindia.com/content/new-ott-releases-october-5-october-11-12-new-movies-and-shows-arriving-on-jiohotstar-netflix-sonyliv-and-more",
-    "platform": "Netflix"
-  },
-  {
-    "id": "tt37603783",
-    "type": "movie",
-    "name": "Above and Below",
-    "poster": "https://images.metahub.space/poster/small/tt37603783/img",
-    "releaseInfo": "2026",
-    "sourceTitle": "Above & Below",
-    "date": "2026-10-09",
-    "dateKind": "reported-ott-date",
-    "source": "GQ India",
-    "sourceUrl": "https://www.gqindia.com/content/new-ott-releases-october-5-october-11-12-new-movies-and-shows-arriving-on-jiohotstar-netflix-sonyliv-and-more",
-    "platform": "Lionsgate Play"
-  },
-  {
-    "id": "tt32499579",
-    "type": "series",
-    "name": "Haunted Hotel",
-    "poster": "https://images.metahub.space/poster/small/tt32499579/img",
-    "releaseInfo": "2025–",
-    "sourceTitle": "Haunted Hotel Season 2",
-    "date": "2026-10-09",
-    "dateKind": "reported-ott-date",
-    "source": "GQ India",
-    "sourceUrl": "https://www.gqindia.com/content/new-ott-releases-october-5-october-11-12-new-movies-and-shows-arriving-on-jiohotstar-netflix-sonyliv-and-more",
-    "platform": "Netflix"
-  },
-  {
     "id": "tt37853455",
     "type": "movie",
     "name": "One Night Only",
@@ -963,7 +924,7 @@
   {
     "id": "tt43682722",
     "type": "movie",
-    "name": "14TH",
+    "name": "14th",
     "poster": "https://live.metahub.space/poster/small/tt43682722/img",
     "releaseInfo": "2026",
     "sourceTitle": "14TH",
@@ -1280,6 +1241,30 @@
     "releaseInfo": "2026–",
     "sourceTitle": "Win the Mall",
     "date": "2026-12-07",
+    "dateKind": "first-observed",
+    "source": "StreamRadar",
+    "sourceUrl": "https://streamradar.bricksgenius.com/catalog/series/streamradar-justin-shows.json"
+  },
+  {
+    "id": "tt50986405",
+    "type": "series",
+    "name": "World War II: Behind Enemy Lines",
+    "poster": "https://images.metahub.space/poster/small/tt50986405/img",
+    "releaseInfo": "2026",
+    "sourceTitle": "World War II: Behind Enemy Lines",
+    "date": "2026-12-11",
+    "dateKind": "first-observed",
+    "source": "StreamRadar",
+    "sourceUrl": "https://streamradar.bricksgenius.com/catalog/series/streamradar-justin-shows.json"
+  },
+  {
+    "id": "tt50366235",
+    "type": "series",
+    "name": "Salish's 12 Games of Christmas",
+    "poster": "https://live.metahub.space/poster/small/tt50366235/img",
+    "releaseInfo": "2026–",
+    "sourceTitle": "Salish’s 12 Games of Christmas",
+    "date": "2026-12-11",
     "dateKind": "first-observed",
     "source": "StreamRadar",
     "sourceUrl": "https://streamradar.bricksgenius.com/catalog/series/streamradar-justin-shows.json"

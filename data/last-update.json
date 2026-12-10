@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-09T17:16:22.035Z",
-  "indiaDate": "2026-12-09",
+  "updatedAt": "2026-12-10T18:50:49.311Z",
+  "indiaDate": "2026-12-11",
   "retention": "two calendar months",
-  "cutoff": "2026-10-09",
+  "cutoff": "2026-10-11",
   "coverage": "Curated, not exhaustive; conservative English-production filter. StreamRadar first-observed dates are NOT OTT dates. GQ dates are explicit arrivals or labelled recommendation dates.",
-  "movieCount": 65,
-  "seriesCount": 42,
+  "movieCount": 63,
+  "seriesCount": 43,
   "sourceHealth": {
     "streamradar": {
       "state": "ok",
-      "checkedAt": "2026-12-09T17:16:04.119Z",
+      "checkedAt": "2026-12-10T18:50:18.569Z",
       "rawCount": 200
     },
     "gq": {
@@ -273,11 +273,6 @@
       "source": "StreamRadar",
       "title": "Kauriburi The Curshed Temple",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "GQ India",
-      "title": "Matchbox The Movie",
-      "reason": "Ambiguous identity: 0 cast-confirmed matches"
     },
     {
       "source": "StreamRadar",
