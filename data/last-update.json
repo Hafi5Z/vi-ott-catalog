@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-10T18:50:49.311Z",
-  "indiaDate": "2026-12-11",
+  "updatedAt": "2026-12-11T20:03:15.221Z",
+  "indiaDate": "2026-12-12",
   "retention": "two calendar months",
-  "cutoff": "2026-10-11",
+  "cutoff": "2026-10-12",
   "coverage": "Curated, not exhaustive; conservative English-production filter. StreamRadar first-observed dates are NOT OTT dates. GQ dates are explicit arrivals or labelled recommendation dates.",
-  "movieCount": 63,
-  "seriesCount": 43,
+  "movieCount": 58,
+  "seriesCount": 40,
   "sourceHealth": {
     "streamradar": {
       "state": "ok",
-      "checkedAt": "2026-12-10T18:50:18.569Z",
+      "checkedAt": "2026-12-11T20:01:41.718Z",
       "rawCount": 200
     },
     "gq": {
@@ -276,8 +276,18 @@
     },
     {
       "source": "StreamRadar",
+      "title": "Kon Honaar Crorepati",
+      "reason": "HTTP 504 from v3-cinemeta.strem.io"
+    },
+    {
+      "source": "StreamRadar",
       "title": "The Good Boss",
       "reason": "IMDb metadata missing"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Corporate Love Story",
+      "reason": "HTTP 504 from v3-cinemeta.strem.io"
     }
   ]
 }
