@@ -1172,5 +1172,77 @@
     "dateKind": "first-observed",
     "source": "StreamRadar",
     "sourceUrl": "https://streamradar.bricksgenius.com/catalog/movie/streamradar-justin-movies.json"
+  },
+  {
+    "id": "tt36957857",
+    "type": "movie",
+    "name": "Jean-Michel Basquiat",
+    "poster": "https://live.metahub.space/poster/small/tt36957857/img",
+    "releaseInfo": "2026",
+    "sourceTitle": "Jean-Michel Basquiat",
+    "date": "2026-12-15",
+    "dateKind": "first-observed",
+    "source": "StreamRadar",
+    "sourceUrl": "https://streamradar.bricksgenius.com/catalog/movie/streamradar-justin-movies.json"
+  },
+  {
+    "id": "tt31189814",
+    "type": "movie",
+    "name": "Fuze",
+    "poster": "https://images.metahub.space/poster/small/tt31189814/img",
+    "releaseInfo": "2026",
+    "sourceTitle": "Fuze",
+    "date": "2026-12-15",
+    "dateKind": "first-observed",
+    "source": "StreamRadar",
+    "sourceUrl": "https://streamradar.bricksgenius.com/catalog/movie/streamradar-justin-movies.json"
+  },
+  {
+    "id": "tt14371256",
+    "type": "movie",
+    "name": "Klara and the Sun",
+    "poster": "https://images.metahub.space/poster/small/tt14371256/img",
+    "releaseInfo": "2025",
+    "sourceTitle": "Klara and the Sun",
+    "date": "2026-12-15",
+    "dateKind": "first-observed",
+    "source": "StreamRadar",
+    "sourceUrl": "https://streamradar.bricksgenius.com/catalog/movie/streamradar-justin-movies.json"
+  },
+  {
+    "id": "tt31614143",
+    "type": "series",
+    "name": "The Murder of JonBenét Ramsey",
+    "poster": "https://images.metahub.space/poster/small/tt31614143/img",
+    "releaseInfo": "2026–",
+    "sourceTitle": "The Murder of JonBenét Ramsey",
+    "date": "2026-12-15",
+    "dateKind": "first-observed",
+    "source": "StreamRadar",
+    "sourceUrl": "https://streamradar.bricksgenius.com/catalog/series/streamradar-justin-shows.json"
+  },
+  {
+    "id": "tt43610460",
+    "type": "series",
+    "name": "Gabby's Dollhouse: Makers and Bakers Holiday",
+    "poster": "https://live.metahub.space/poster/small/tt43610460/img",
+    "releaseInfo": "2026–",
+    "sourceTitle": "Gabby’s Dollhouse: Makers and Bakers Holiday",
+    "date": "2026-12-15",
+    "dateKind": "first-observed",
+    "source": "StreamRadar",
+    "sourceUrl": "https://streamradar.bricksgenius.com/catalog/series/streamradar-justin-shows.json"
+  },
+  {
+    "id": "tt6546758",
+    "type": "series",
+    "name": "Schooled",
+    "poster": "https://images.metahub.space/poster/small/tt6546758/img",
+    "releaseInfo": "2019–2020",
+    "sourceTitle": "Schooled",
+    "date": "2026-12-15",
+    "dateKind": "first-observed",
+    "source": "StreamRadar",
+    "sourceUrl": "https://streamradar.bricksgenius.com/catalog/series/streamradar-justin-shows.json"
   }
 ]
