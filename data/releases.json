@@ -1104,8 +1104,8 @@
   {
     "id": "tt50688819",
     "type": "series",
-    "name": "OOBAH: Scams for a Better Tomorrow",
-    "poster": "https://live.metahub.space/poster/small/tt50688819/img",
+    "name": "Oobah: Scams for a Better Tomorrow",
+    "poster": "https://images.metahub.space/poster/small/tt50688819/img",
     "releaseInfo": "2026–",
     "sourceTitle": "Oobah: Scams for a Better Tomorrow",
     "date": "2026-12-07",
@@ -1202,7 +1202,7 @@
     "type": "movie",
     "name": "Klara and the Sun",
     "poster": "https://images.metahub.space/poster/small/tt14371256/img",
-    "releaseInfo": "2025",
+    "releaseInfo": "2026",
     "sourceTitle": "Klara and the Sun",
     "date": "2026-12-15",
     "dateKind": "first-observed",
@@ -1241,6 +1241,18 @@
     "releaseInfo": "2019–2020",
     "sourceTitle": "Schooled",
     "date": "2026-12-15",
+    "dateKind": "first-observed",
+    "source": "StreamRadar",
+    "sourceUrl": "https://streamradar.bricksgenius.com/catalog/series/streamradar-justin-shows.json"
+  },
+  {
+    "id": "tt51612504",
+    "type": "series",
+    "name": "My Favorite Murder",
+    "poster": "https://live.metahub.space/poster/small/tt51612504/img",
+    "releaseInfo": "2026–",
+    "sourceTitle": "My Favorite Murder",
+    "date": "2026-12-16",
     "dateKind": "first-observed",
     "source": "StreamRadar",
     "sourceUrl": "https://streamradar.bricksgenius.com/catalog/series/streamradar-justin-shows.json"
