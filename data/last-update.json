@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T23:44:32.521Z",
+  "updatedAt": "2026-12-16T14:48:11.401Z",
   "indiaDate": "2026-12-16",
   "retention": "two calendar months",
   "cutoff": "2026-10-16",
@@ -9,7 +9,7 @@
   "sourceHealth": {
     "streamradar": {
       "state": "ok",
-      "checkedAt": "2026-12-15T23:43:55.167Z",
+      "checkedAt": "2026-12-16T14:47:42.089Z",
       "rawCount": 200
     },
     "gq": {
@@ -266,7 +266,7 @@
     },
     {
       "source": "StreamRadar",
-      "title": "Dr. Hassan",
+      "title": "Model Colony",
       "reason": "IMDb metadata missing"
     },
     {
