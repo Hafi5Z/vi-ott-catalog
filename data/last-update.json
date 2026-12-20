@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-19T09:36:01.422Z",
-  "indiaDate": "2026-12-19",
+  "updatedAt": "2026-12-20T09:42:13.310Z",
+  "indiaDate": "2026-12-20",
   "retention": "two calendar months",
-  "cutoff": "2026-10-19",
+  "cutoff": "2026-10-20",
   "coverage": "Curated, not exhaustive; conservative English-production filter. StreamRadar first-observed dates are NOT OTT dates. GQ dates are explicit arrivals or labelled recommendation dates.",
-  "movieCount": 61,
+  "movieCount": 62,
   "seriesCount": 44,
   "sourceHealth": {
     "streamradar": {
       "state": "ok",
-      "checkedAt": "2026-12-19T09:35:39.830Z",
+      "checkedAt": "2026-12-20T09:42:03.520Z",
       "rawCount": 200
     },
     "gq": {
@@ -266,11 +266,6 @@
     },
     {
       "source": "StreamRadar",
-      "title": "Maya Lady",
-      "reason": "IMDb metadata missing"
-    },
-    {
-      "source": "StreamRadar",
       "title": "Dr. Hassan",
       "reason": "IMDb metadata missing"
     },
@@ -282,11 +277,6 @@
     {
       "source": "StreamRadar",
       "title": "Kon Honaar Crorepati",
-      "reason": "IMDb metadata missing"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Corporate Love Story",
       "reason": "IMDb metadata missing"
     }
   ]

@@ -1154,7 +1154,7 @@
     "type": "series",
     "name": "Salish's 12 Games of Christmas",
     "poster": "https://live.metahub.space/poster/small/tt50366235/img",
-    "releaseInfo": "2026–",
+    "releaseInfo": "2026–2026",
     "sourceTitle": "Salish’s 12 Games of Christmas",
     "date": "2026-12-11",
     "dateKind": "first-observed",
@@ -1256,5 +1256,17 @@
     "dateKind": "first-observed",
     "source": "StreamRadar",
     "sourceUrl": "https://streamradar.bricksgenius.com/catalog/series/streamradar-justin-shows.json"
+  },
+  {
+    "id": "tt52899152",
+    "type": "movie",
+    "name": "Tyson Fury vs. Anthony Joshua",
+    "poster": "https://images.metahub.space/poster/small/tt52899152/img",
+    "releaseInfo": "2026",
+    "sourceTitle": "Tyson Fury vs. Anthony Joshua",
+    "date": "2026-12-20",
+    "dateKind": "first-observed",
+    "source": "StreamRadar",
+    "sourceUrl": "https://streamradar.bricksgenius.com/catalog/movie/streamradar-justin-movies.json"
   }
 ]
