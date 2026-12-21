@@ -1268,5 +1268,89 @@
     "dateKind": "first-observed",
     "source": "StreamRadar",
     "sourceUrl": "https://streamradar.bricksgenius.com/catalog/movie/streamradar-justin-movies.json"
+  },
+  {
+    "id": "tt32432654",
+    "type": "movie",
+    "name": "Girls Like Girls",
+    "poster": "https://images.metahub.space/poster/small/tt32432654/img",
+    "releaseInfo": "2026",
+    "sourceTitle": "Girls Like Girls",
+    "date": "2026-12-21",
+    "dateKind": "first-observed",
+    "source": "StreamRadar",
+    "sourceUrl": "https://streamradar.bricksgenius.com/catalog/movie/streamradar-justin-movies.json"
+  },
+  {
+    "id": "tt30332302",
+    "type": "movie",
+    "name": "Kill Me Again",
+    "poster": "https://live.metahub.space/poster/small/tt30332302/img",
+    "releaseInfo": "2025",
+    "sourceTitle": "Kill Me Again",
+    "date": "2026-12-21",
+    "dateKind": "first-observed",
+    "source": "StreamRadar",
+    "sourceUrl": "https://streamradar.bricksgenius.com/catalog/movie/streamradar-justin-movies.json"
+  },
+  {
+    "id": "tt18270542",
+    "type": "movie",
+    "name": "Ray Gunn",
+    "poster": "https://images.metahub.space/poster/small/tt18270542/img",
+    "releaseInfo": "2026",
+    "sourceTitle": "Ray Gunn",
+    "date": "2026-12-21",
+    "dateKind": "first-observed",
+    "source": "StreamRadar",
+    "sourceUrl": "https://streamradar.bricksgenius.com/catalog/movie/streamradar-justin-movies.json"
+  },
+  {
+    "id": "tt51547873",
+    "type": "movie",
+    "name": "A Deadly Affair: The Pamela Smart Story",
+    "poster": "https://images.metahub.space/poster/small/tt51547873/img",
+    "releaseInfo": "2026",
+    "sourceTitle": "A Deadly Affair: The Pamela Smart Story",
+    "date": "2026-12-21",
+    "dateKind": "first-observed",
+    "source": "StreamRadar",
+    "sourceUrl": "https://streamradar.bricksgenius.com/catalog/movie/streamradar-justin-movies.json"
+  },
+  {
+    "id": "tt38884617",
+    "type": "movie",
+    "name": "'Tis So Sweet",
+    "poster": "https://images.metahub.space/poster/small/tt38884617/img",
+    "releaseInfo": "2026",
+    "sourceTitle": "Give Me Some Sugah",
+    "date": "2026-12-21",
+    "dateKind": "first-observed",
+    "source": "StreamRadar",
+    "sourceUrl": "https://streamradar.bricksgenius.com/catalog/movie/streamradar-justin-movies.json"
+  },
+  {
+    "id": "tt52829160",
+    "type": "series",
+    "name": "Overkill: What Happened to Todd Stermer?",
+    "poster": "https://live.metahub.space/poster/small/tt52829160/img",
+    "releaseInfo": "2026–2026",
+    "sourceTitle": "Overkill: What Happened to Todd Stermer?",
+    "date": "2026-12-21",
+    "dateKind": "first-observed",
+    "source": "StreamRadar",
+    "sourceUrl": "https://streamradar.bricksgenius.com/catalog/series/streamradar-justin-shows.json"
+  },
+  {
+    "id": "tt36634761",
+    "type": "series",
+    "name": "Unaccustomed Earth",
+    "poster": "https://live.metahub.space/poster/small/tt36634761/img",
+    "releaseInfo": "2026–",
+    "sourceTitle": "Unaccustomed Earth",
+    "date": "2026-12-21",
+    "dateKind": "first-observed",
+    "source": "StreamRadar",
+    "sourceUrl": "https://streamradar.bricksgenius.com/catalog/series/streamradar-justin-shows.json"
   }
 ]

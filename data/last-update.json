@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-20T09:42:13.310Z",
-  "indiaDate": "2026-12-20",
+  "updatedAt": "2026-12-21T11:08:10.122Z",
+  "indiaDate": "2026-12-21",
   "retention": "two calendar months",
-  "cutoff": "2026-10-20",
+  "cutoff": "2026-10-21",
   "coverage": "Curated, not exhaustive; conservative English-production filter. StreamRadar first-observed dates are NOT OTT dates. GQ dates are explicit arrivals or labelled recommendation dates.",
-  "movieCount": 62,
-  "seriesCount": 44,
+  "movieCount": 67,
+  "seriesCount": 46,
   "sourceHealth": {
     "streamradar": {
       "state": "ok",
-      "checkedAt": "2026-12-20T09:42:03.520Z",
+      "checkedAt": "2026-12-21T11:07:01.060Z",
       "rawCount": 200
     },
     "gq": {
@@ -31,12 +31,22 @@
   "unresolved": [
     {
       "source": "StreamRadar",
+      "title": "Ramayana: Rise of a Legend",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "The Night Mother Returns Home",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
       "title": "Doctor Doom vs. Avengers",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
       "source": "StreamRadar",
-      "title": "DNK",
+      "title": "Torment",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
@@ -47,6 +57,21 @@
     {
       "source": "StreamRadar",
       "title": "Diary of a Wimpy Kid: The Getaway",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "WWE Raw: John Cena Classic",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "WWE Wrestlepalooza 2026",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "DNK",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
@@ -76,27 +101,17 @@
     },
     {
       "source": "StreamRadar",
-      "title": "Dasher",
+      "title": "Kireedam: Vilkkappetta Swapnangal",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
       "source": "StreamRadar",
-      "title": "April X",
+      "title": "Call Me Bae Season 2",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
       "source": "StreamRadar",
-      "title": "Maddie’s Secret",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "The Buffalo Miracle",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Maxton Hall – The World Between Us Season 3",
+      "title": "Rangbaaz Season 4",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
@@ -106,22 +121,17 @@
     },
     {
       "source": "StreamRadar",
+      "title": "Hide and See!",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
       "title": "Only Murders in the Building Season 6",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
       "source": "StreamRadar",
-      "title": "I Am a Running Mate",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "4U.dou",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Pitch To Get Rich Season 2",
+      "title": "Too Young To Love",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
@@ -131,7 +141,47 @@
     },
     {
       "source": "StreamRadar",
-      "title": "Grifters",
+      "title": "The Cage Season 2",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "De viaje con los Derbez Season 6",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Raandhuni Na Kaanduni",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Pitch To Get Rich Season 2",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "My Next Guest Needs No Introduction with David Letterman Season 7",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Maxton Hall – The World Between Us Season 3",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "My Secret Friend Hechi",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "I Am a Running Mate",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Good Morning STARTO",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
@@ -141,7 +191,12 @@
     },
     {
       "source": "StreamRadar",
-      "title": "Raandhuni Na Kaanduni",
+      "title": "4U.dou",
+      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+    },
+    {
+      "source": "StreamRadar",
+      "title": "Grifters",
       "reason": "No reliable IMDb ID; excluded for playback compatibility"
     },
     {
@@ -241,28 +296,13 @@
     },
     {
       "source": "StreamRadar",
-      "title": "Student of the Year: After Dark",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+      "title": "Dona Lurdes: O Filme",
+      "reason": "HTTP 504 from v3-cinemeta.strem.io"
     },
     {
       "source": "StreamRadar",
-      "title": "All’s Fair Season 2",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Valentina and the 12 Signs",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "St. Denis Medical Season 3",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "The Fall And Rise Of Reggie Dinkins S2",
-      "reason": "No reliable IMDb ID; excluded for playback compatibility"
+      "title": "OT-8 Mrityulok",
+      "reason": "IMDb metadata missing"
     },
     {
       "source": "StreamRadar",
@@ -271,12 +311,12 @@
     },
     {
       "source": "StreamRadar",
-      "title": "Model Colony",
+      "title": "Kon Honaar Crorepati",
       "reason": "IMDb metadata missing"
     },
     {
       "source": "StreamRadar",
-      "title": "Kon Honaar Crorepati",
+      "title": "Corporate Love Story",
       "reason": "IMDb metadata missing"
     }
   ]
