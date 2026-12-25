@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-24T10:52:05.194Z",
-  "indiaDate": "2026-12-24",
+  "updatedAt": "2026-12-25T11:00:25.548Z",
+  "indiaDate": "2026-12-25",
   "retention": "two calendar months",
-  "cutoff": "2026-10-24",
+  "cutoff": "2026-10-25",
   "coverage": "Curated, not exhaustive; conservative English-production filter. StreamRadar first-observed dates are NOT OTT dates. GQ dates are explicit arrivals or labelled recommendation dates.",
   "movieCount": 67,
   "seriesCount": 46,
   "sourceHealth": {
     "streamradar": {
       "state": "ok",
-      "checkedAt": "2026-12-24T10:51:56.247Z",
+      "checkedAt": "2026-12-25T11:00:10.510Z",
       "rawCount": 200
     },
     "gq": {
@@ -302,11 +302,6 @@
     {
       "source": "StreamRadar",
       "title": "Dr. Hassan",
-      "reason": "IMDb metadata missing"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Model Colony",
       "reason": "IMDb metadata missing"
     },
     {
