@@ -1,17 +1,5 @@
 [
   {
-    "id": "tt46027225",
-    "type": "movie",
-    "name": "Super Scam Me",
-    "poster": "https://images.metahub.space/poster/small/tt46027225/img",
-    "releaseInfo": "2026",
-    "sourceTitle": "Super Scam Me",
-    "date": "2026-10-31",
-    "dateKind": "first-observed",
-    "source": "StreamRadar",
-    "sourceUrl": "https://streamradar.bricksgenius.com/catalog/movie/streamradar-justin-movies.json"
-  },
-  {
     "id": "tt48933405",
     "type": "movie",
     "name": "Theo Von: I'm Doing Fine",
@@ -137,18 +125,6 @@
     "poster": "https://images.metahub.space/poster/small/tt31349844/img",
     "releaseInfo": "2026",
     "sourceTitle": "Runner",
-    "date": "2026-11-09",
-    "dateKind": "first-observed",
-    "source": "StreamRadar",
-    "sourceUrl": "https://streamradar.bricksgenius.com/catalog/movie/streamradar-justin-movies.json"
-  },
-  {
-    "id": "tt33335204",
-    "type": "movie",
-    "name": "Peak Everything",
-    "poster": "https://live.metahub.space/poster/small/tt33335204/img",
-    "releaseInfo": "2025",
-    "sourceTitle": "Peak Everything",
     "date": "2026-11-09",
     "dateKind": "first-observed",
     "source": "StreamRadar",
@@ -394,18 +370,6 @@
     "sourceUrl": "https://streamradar.bricksgenius.com/catalog/movie/streamradar-justin-movies.json"
   },
   {
-    "id": "tt28153464",
-    "type": "movie",
-    "name": "Day of a Lion",
-    "poster": "https://live.metahub.space/poster/small/tt28153464/img",
-    "releaseInfo": "2025",
-    "sourceTitle": "Day of a Lion",
-    "date": "2026-11-16",
-    "dateKind": "first-observed",
-    "source": "StreamRadar",
-    "sourceUrl": "https://streamradar.bricksgenius.com/catalog/movie/streamradar-justin-movies.json"
-  },
-  {
     "id": "tt7526136",
     "type": "movie",
     "name": "Heart of the Beast",
@@ -532,18 +496,6 @@
     "poster": "https://images.metahub.space/poster/small/tt21285562/img",
     "releaseInfo": "2026",
     "sourceTitle": "The Dog Stars",
-    "date": "2026-12-07",
-    "dateKind": "first-observed",
-    "source": "StreamRadar",
-    "sourceUrl": "https://streamradar.bricksgenius.com/catalog/movie/streamradar-justin-movies.json"
-  },
-  {
-    "id": "tt37969239",
-    "type": "movie",
-    "name": "The Bend in the River",
-    "poster": "https://live.metahub.space/poster/small/tt37969239/img",
-    "releaseInfo": "2025",
-    "sourceTitle": "The Bend in the River",
     "date": "2026-12-07",
     "dateKind": "first-observed",
     "source": "StreamRadar",
@@ -854,7 +806,7 @@
     "type": "series",
     "name": "Salish's 12 Games of Christmas",
     "poster": "https://live.metahub.space/poster/small/tt50366235/img",
-    "releaseInfo": "2026–2026",
+    "releaseInfo": "2026–",
     "sourceTitle": "Salish’s 12 Games of Christmas",
     "date": "2026-12-11",
     "dateKind": "first-observed",
@@ -976,18 +928,6 @@
     "poster": "https://images.metahub.space/poster/small/tt32432654/img",
     "releaseInfo": "2026",
     "sourceTitle": "Girls Like Girls",
-    "date": "2026-12-21",
-    "dateKind": "first-observed",
-    "source": "StreamRadar",
-    "sourceUrl": "https://streamradar.bricksgenius.com/catalog/movie/streamradar-justin-movies.json"
-  },
-  {
-    "id": "tt30332302",
-    "type": "movie",
-    "name": "Kill Me Again",
-    "poster": "https://live.metahub.space/poster/small/tt30332302/img",
-    "releaseInfo": "2025",
-    "sourceTitle": "Kill Me Again",
     "date": "2026-12-21",
     "dateKind": "first-observed",
     "source": "StreamRadar",
