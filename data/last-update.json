@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2027-01-01T11:45:31.482Z",
-  "indiaDate": "2027-01-01",
+  "updatedAt": "2027-01-02T10:45:15.463Z",
+  "indiaDate": "2027-01-02",
   "retention": "two calendar months",
-  "cutoff": "2026-11-01",
+  "cutoff": "2026-11-02",
   "coverage": "Curated, not exhaustive; conservative English-production filter. StreamRadar first-observed dates are NOT OTT dates. GQ dates are explicit arrivals or labelled recommendation dates.",
   "movieCount": 50,
   "seriesCount": 33,
   "sourceHealth": {
     "streamradar": {
       "state": "ok",
-      "checkedAt": "2027-01-01T11:45:02.143Z",
+      "checkedAt": "2027-01-02T10:45:04.196Z",
       "rawCount": 200
     },
     "gq": {
@@ -307,11 +307,6 @@
     {
       "source": "StreamRadar",
       "title": "Kon Honaar Crorepati",
-      "reason": "IMDb metadata missing"
-    },
-    {
-      "source": "StreamRadar",
-      "title": "Corporate Love Story",
       "reason": "IMDb metadata missing"
     }
   ]
